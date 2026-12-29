@@ -33,4 +33,4 @@
 <tr><td width="58"><img src="assets/project-log-light.svg" width="32" height="32" alt=""></td><td width="230"><b>log-csv-gather</b></td><td width="540">여러 검사 PC의 로그를 Google Drive로 모으는 자동 수집 도구</td></tr>
 </table>
 
-<sub>업무용 프로젝트의 소스 코드는 비공개입니다.</sub> · [포트폴리오](https://cuddly-sky-45f.notion.site/31f8d47454cf80b8ab64d28507289bce)
+<sub>업무용 프로젝트의 소스 코드는 비공개입니다.</sub> · [포트폴리오](https://precious-raja-142.notion.site/4030aaa3b74c819ca7faf0663b4cc598)
